@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "e675e49d2381f9ee36763f9fcb78a39087df9fdfd8abde641082a0e44a8770a7",
+  "cargo_lock_sha256": "3212cf8530aa09b6eb90d33351846f16b220bd134b440e7f4f265811759e42fd",
   "manifest_sha256": {
-    "Cargo.toml": "ca72d93d8d3153f819c6f0d7716ecbda1d5471715196267b3e25c38155e6d4bf"
+    "Cargo.toml": "29ce6c3b402476626e2030153a8d750fe5953b99d9f03b0567cc3894330bb530"
   },
   "target_resolves": {
     "base": {
@@ -272,7 +272,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "sekkei-0.2.2": {
+      "sekkei-0.2.3": {
         "runtime_dependencies": [
           {
             "name": "serde",
@@ -1363,7 +1363,7 @@
     "ryu-1.0.23": {
       "edition": "2021"
     },
-    "sekkei-0.2.2": {
+    "sekkei-0.2.3": {
       "edition": "2024",
       "lib_target": {
         "name": "sekkei",
